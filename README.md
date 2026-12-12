@@ -7,11 +7,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/JaiSurya07-Peace/LEET-SUBMISSIONS/tree/master/0001-two-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/JaiSurya07-Peace/LEET-SUBMISSIONS/tree/master/0560-subarray-sum-equals-k) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/JaiSurya07-Peace/LEET-SUBMISSIONS/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/JaiSurya07-Peace/LEET-SUBMISSIONS/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0560-subarray-sum-equals-k](https://github.com/JaiSurya07-Peace/LEET-SUBMISSIONS/tree/master/0560-subarray-sum-equals-k) |
 ## String
 |  |
 | ------- |
@@ -20,4 +22,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/JaiSurya07-Peace/LEET-SUBMISSIONS/tree/master/0003-longest-substring-without-repeating-characters) |
+## Prefix Sum
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/JaiSurya07-Peace/LEET-SUBMISSIONS/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
